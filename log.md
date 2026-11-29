@@ -5,6 +5,12 @@
 ---
 
 <!-- ENTRIES START -->
+## [2026-11-29] #2076 — [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/)
+
+**Difficulty:** 🔴 Hard &nbsp;|&nbsp; **Acceptance:** 74.4%  
+**Tags:** `Union-Find` `Graph Theory`
+
+---
 ## [2026-11-28] #3947 — [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/)
 
 **Difficulty:** 🟡 Medium &nbsp;|&nbsp; **Acceptance:** 59.1%  
