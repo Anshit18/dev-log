@@ -5,6 +5,12 @@
 ---
 
 <!-- ENTRIES START -->
+## [2026-11-30] #1357 — [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/)
+
+**Difficulty:** 🟡 Medium &nbsp;|&nbsp; **Acceptance:** 79.4%  
+**Tags:** `Array` `Hash Table` `Design`
+
+---
 ## [2026-11-29] #2076 — [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/)
 
 **Difficulty:** 🔴 Hard &nbsp;|&nbsp; **Acceptance:** 74.4%  
