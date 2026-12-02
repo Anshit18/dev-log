@@ -5,6 +5,12 @@
 ---
 
 <!-- ENTRIES START -->
+## [2026-12-02] #1202 — [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/)
+
+**Difficulty:** 🟡 Medium &nbsp;|&nbsp; **Acceptance:** 62.2%  
+**Tags:** `Array` `Hash Table` `String` `Depth-First Search` `Breadth-First Search` `Union-Find` `Sorting`
+
+---
 ## [2026-11-30] #1357 — [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/)
 
 **Difficulty:** 🟡 Medium &nbsp;|&nbsp; **Acceptance:** 79.4%  
