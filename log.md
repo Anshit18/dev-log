@@ -5,6 +5,12 @@
 ---
 
 <!-- ENTRIES START -->
+## [2026-12-03] #1203 — [Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/)
+
+**Difficulty:** 🔴 Hard &nbsp;|&nbsp; **Acceptance:** 69.3%  
+**Tags:** `Depth-First Search` `Breadth-First Search` `Graph Theory` `Topological Sort` `Directed Acyclic Graph`
+
+---
 ## [2026-12-02] #1202 — [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/)
 
 **Difficulty:** 🟡 Medium &nbsp;|&nbsp; **Acceptance:** 62.2%  
