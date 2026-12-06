@@ -5,6 +5,12 @@
 ---
 
 <!-- ENTRIES START -->
+## [2026-12-06] #2097 — [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/)
+
+**Difficulty:** 🔴 Hard &nbsp;|&nbsp; **Acceptance:** 70.9%  
+**Tags:** `Array` `Depth-First Search` `Graph Theory` `Eulerian Circuit` `Eulerian Path` `Semi-Eulerian Graph`
+
+---
 ## [2026-12-05] #3561 — [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/)
 
 **Difficulty:** 🟡 Medium &nbsp;|&nbsp; **Acceptance:** 69.1%  
