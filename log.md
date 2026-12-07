@@ -5,6 +5,12 @@
 ---
 
 <!-- ENTRIES START -->
+## [2026-12-07] #2086 — [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/)
+
+**Difficulty:** 🟡 Medium &nbsp;|&nbsp; **Acceptance:** 62.4%  
+**Tags:** `String` `Dynamic Programming` `Greedy`
+
+---
 ## [2026-12-06] #2097 — [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/)
 
 **Difficulty:** 🔴 Hard &nbsp;|&nbsp; **Acceptance:** 70.9%  
