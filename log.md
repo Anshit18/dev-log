@@ -5,6 +5,12 @@
 ---
 
 <!-- ENTRIES START -->
+## [2026-12-08] #2256 — [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/)
+
+**Difficulty:** 🟡 Medium &nbsp;|&nbsp; **Acceptance:** 51.8%  
+**Tags:** `Array` `Prefix Sum`
+
+---
 ## [2026-12-07] #2086 — [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/)
 
 **Difficulty:** 🟡 Medium &nbsp;|&nbsp; **Acceptance:** 62.4%  
