@@ -5,6 +5,12 @@
 ---
 
 <!-- ENTRIES START -->
+## [2026-12-09] #2301 — [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/)
+
+**Difficulty:** 🔴 Hard &nbsp;|&nbsp; **Acceptance:** 65.7%  
+**Tags:** `Array` `Hash Table` `String` `String Matching`
+
+---
 ## [2026-12-08] #2256 — [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/)
 
 **Difficulty:** 🟡 Medium &nbsp;|&nbsp; **Acceptance:** 51.8%  
