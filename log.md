@@ -5,6 +5,12 @@
 ---
 
 <!-- ENTRIES START -->
+## [2026-12-10] #2295 — [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/)
+
+**Difficulty:** 🟡 Medium &nbsp;|&nbsp; **Acceptance:** 71.5%  
+**Tags:** `Array` `Hash Table` `Simulation`
+
+---
 ## [2026-12-09] #2301 — [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/)
 
 **Difficulty:** 🔴 Hard &nbsp;|&nbsp; **Acceptance:** 65.7%  
