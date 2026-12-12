@@ -5,6 +5,12 @@
 ---
 
 <!-- ENTRIES START -->
+## [2026-12-12] #3732 — [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/)
+
+**Difficulty:** 🟡 Medium &nbsp;|&nbsp; **Acceptance:** 48.4%  
+**Tags:** `Array` `Math` `Greedy` `Sorting`
+
+---
 ## [2026-12-10] #2295 — [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/)
 
 **Difficulty:** 🟡 Medium &nbsp;|&nbsp; **Acceptance:** 71.5%  
