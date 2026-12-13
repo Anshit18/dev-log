@@ -5,6 +5,12 @@
 ---
 
 <!-- ENTRIES START -->
+## [2026-12-13] #1844 — [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/)
+
+**Difficulty:** 🟢 Easy &nbsp;|&nbsp; **Acceptance:** 87.2%  
+**Tags:** `String`
+
+---
 ## [2026-12-12] #3732 — [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/)
 
 **Difficulty:** 🟡 Medium &nbsp;|&nbsp; **Acceptance:** 48.4%  
