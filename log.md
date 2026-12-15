@@ -5,6 +5,12 @@
 ---
 
 <!-- ENTRIES START -->
+## [2026-12-15] #1992 — [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/)
+
+**Difficulty:** 🟡 Medium &nbsp;|&nbsp; **Acceptance:** 76.0%  
+**Tags:** `Array` `Depth-First Search` `Breadth-First Search` `Matrix`
+
+---
 ## [2026-12-13] #1844 — [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/)
 
 **Difficulty:** 🟢 Easy &nbsp;|&nbsp; **Acceptance:** 87.2%  
