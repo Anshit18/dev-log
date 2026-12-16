@@ -5,6 +5,12 @@
 ---
 
 <!-- ENTRIES START -->
+## [2026-12-16] #3738 — [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/)
+
+**Difficulty:** 🟡 Medium &nbsp;|&nbsp; **Acceptance:** 27.8%  
+**Tags:** `Array` `Dynamic Programming`
+
+---
 ## [2026-12-15] #1992 — [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/)
 
 **Difficulty:** 🟡 Medium &nbsp;|&nbsp; **Acceptance:** 76.0%  
