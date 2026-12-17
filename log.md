@@ -5,6 +5,12 @@
 ---
 
 <!-- ENTRIES START -->
+## [2026-12-17] #3872 — [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/)
+
+**Difficulty:** 🟡 Medium &nbsp;|&nbsp; **Acceptance:** 42.0%  
+**Tags:** `Array` `Enumeration`
+
+---
 ## [2026-12-16] #3738 — [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/)
 
 **Difficulty:** 🟡 Medium &nbsp;|&nbsp; **Acceptance:** 27.8%  
