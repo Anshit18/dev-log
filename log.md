@@ -5,6 +5,12 @@
 ---
 
 <!-- ENTRIES START -->
+## [2026-12-18] #3500 — [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/)
+
+**Difficulty:** 🔴 Hard &nbsp;|&nbsp; **Acceptance:** 60.3%  
+**Tags:** `Array` `Dynamic Programming` `Prefix Sum` `Li Chao Tree`
+
+---
 ## [2026-12-17] #3872 — [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/)
 
 **Difficulty:** 🟡 Medium &nbsp;|&nbsp; **Acceptance:** 42.0%  
