@@ -5,6 +5,12 @@
 ---
 
 <!-- ENTRIES START -->
+## [2026-12-19] #1961 — [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/)
+
+**Difficulty:** 🟢 Easy &nbsp;|&nbsp; **Acceptance:** 58.2%  
+**Tags:** `Array` `Two Pointers` `String`
+
+---
 ## [2026-12-18] #3500 — [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/)
 
 **Difficulty:** 🔴 Hard &nbsp;|&nbsp; **Acceptance:** 60.3%  
