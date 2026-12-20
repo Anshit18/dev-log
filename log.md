@@ -5,6 +5,12 @@
 ---
 
 <!-- ENTRIES START -->
+## [2026-12-20] #2104 — [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/)
+
+**Difficulty:** 🟡 Medium &nbsp;|&nbsp; **Acceptance:** 64.2%  
+**Tags:** `Array` `Stack` `Monotonic Stack`
+
+---
 ## [2026-12-19] #1961 — [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/)
 
 **Difficulty:** 🟢 Easy &nbsp;|&nbsp; **Acceptance:** 58.2%  
