@@ -5,6 +5,12 @@
 ---
 
 <!-- ENTRIES START -->
+## [2026-12-21] #2060 — [Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/)
+
+**Difficulty:** 🔴 Hard &nbsp;|&nbsp; **Acceptance:** 62.4%  
+**Tags:** `String` `Dynamic Programming`
+
+---
 ## [2026-12-20] #2104 — [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/)
 
 **Difficulty:** 🟡 Medium &nbsp;|&nbsp; **Acceptance:** 64.2%  
