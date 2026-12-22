@@ -5,6 +5,12 @@
 ---
 
 <!-- ENTRIES START -->
+## [2026-12-22] #3545 — [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/)
+
+**Difficulty:** 🟢 Easy &nbsp;|&nbsp; **Acceptance:** 79.2%  
+**Tags:** `Hash Table` `String` `Greedy` `Sorting` `Counting`
+
+---
 ## [2026-12-21] #2060 — [Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/)
 
 **Difficulty:** 🔴 Hard &nbsp;|&nbsp; **Acceptance:** 62.4%  
