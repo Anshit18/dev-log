@@ -5,6 +5,12 @@
 ---
 
 <!-- ENTRIES START -->
+## [2026-12-23] #2262 — [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/)
+
+**Difficulty:** 🔴 Hard &nbsp;|&nbsp; **Acceptance:** 64.9%  
+**Tags:** `Hash Table` `String` `Dynamic Programming`
+
+---
 ## [2026-12-22] #3545 — [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/)
 
 **Difficulty:** 🟢 Easy &nbsp;|&nbsp; **Acceptance:** 79.2%  
