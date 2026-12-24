@@ -5,6 +5,12 @@
 ---
 
 <!-- ENTRIES START -->
+## [2026-12-24] #319 — [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/)
+
+**Difficulty:** 🟡 Medium &nbsp;|&nbsp; **Acceptance:** 58.4%  
+**Tags:** `Math` `Brainteaser`
+
+---
 ## [2026-12-23] #2262 — [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/)
 
 **Difficulty:** 🔴 Hard &nbsp;|&nbsp; **Acceptance:** 64.9%  
