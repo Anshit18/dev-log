@@ -5,6 +5,12 @@
 ---
 
 <!-- ENTRIES START -->
+## [2026-12-25] #672 — [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/)
+
+**Difficulty:** 🟡 Medium &nbsp;|&nbsp; **Acceptance:** 61.1%  
+**Tags:** `Math` `Bit Manipulation` `Depth-First Search` `Breadth-First Search`
+
+---
 ## [2026-12-24] #319 — [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/)
 
 **Difficulty:** 🟡 Medium &nbsp;|&nbsp; **Acceptance:** 58.4%  
