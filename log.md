@@ -5,6 +5,12 @@
 ---
 
 <!-- ENTRIES START -->
+## [2026-12-26] #3842 — [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/)
+
+**Difficulty:** 🟢 Easy &nbsp;|&nbsp; **Acceptance:** 77.0%  
+**Tags:** `Array` `Hash Table` `Sorting` `Simulation`
+
+---
 ## [2026-12-25] #672 — [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/)
 
 **Difficulty:** 🟡 Medium &nbsp;|&nbsp; **Acceptance:** 61.1%  
