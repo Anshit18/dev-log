@@ -5,6 +5,12 @@
 ---
 
 <!-- ENTRIES START -->
+## [2026-12-27] #3894 — [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/)
+
+**Difficulty:** 🟢 Easy &nbsp;|&nbsp; **Acceptance:** 87.0%  
+**Tags:** `Math` `String` `Simulation`
+
+---
 ## [2026-12-26] #3842 — [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/)
 
 **Difficulty:** 🟢 Easy &nbsp;|&nbsp; **Acceptance:** 77.0%  
