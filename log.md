@@ -5,6 +5,12 @@
 ---
 
 <!-- ENTRIES START -->
+## [2026-12-28] #3964 — [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/)
+
+**Difficulty:** 🟡 Medium &nbsp;|&nbsp; **Acceptance:** 50.6%  
+**Tags:** `Array` `Prefix Sum`
+
+---
 ## [2026-12-27] #3894 — [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/)
 
 **Difficulty:** 🟢 Easy &nbsp;|&nbsp; **Acceptance:** 87.0%  
