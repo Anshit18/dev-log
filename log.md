@@ -5,6 +5,12 @@
 ---
 
 <!-- ENTRIES START -->
+## [2026-12-29] #3530 — [Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/)
+
+**Difficulty:** 🔴 Hard &nbsp;|&nbsp; **Acceptance:** 60.4%  
+**Tags:** `Array` `Dynamic Programming` `Bit Manipulation` `Graph Theory` `Topological Sort` `Bitmask`
+
+---
 ## [2026-12-28] #3964 — [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/)
 
 **Difficulty:** 🟡 Medium &nbsp;|&nbsp; **Acceptance:** 50.6%  
