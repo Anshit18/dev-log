@@ -5,6 +5,12 @@
 ---
 
 <!-- ENTRIES START -->
+## [2026-12-30] #2053 — [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/)
+
+**Difficulty:** 🟢 Easy &nbsp;|&nbsp; **Acceptance:** 83.7%  
+**Tags:** `Array` `Hash Table` `String` `Counting`
+
+---
 ## [2026-12-29] #3530 — [Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/)
 
 **Difficulty:** 🔴 Hard &nbsp;|&nbsp; **Acceptance:** 60.4%  
