@@ -5,6 +5,12 @@
 ---
 
 <!-- ENTRIES START -->
+## [2026-12-31] #1791 — [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/)
+
+**Difficulty:** 🟢 Easy &nbsp;|&nbsp; **Acceptance:** 87.3%  
+**Tags:** `Graph Theory`
+
+---
 ## [2026-12-30] #2053 — [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/)
 
 **Difficulty:** 🟢 Easy &nbsp;|&nbsp; **Acceptance:** 83.7%  
