@@ -5,6 +5,12 @@
 ---
 
 <!-- ENTRIES START -->
+## [2027-01-01] #278 — [First Bad Version](https://leetcode.com/problems/first-bad-version/)
+
+**Difficulty:** 🟢 Easy &nbsp;|&nbsp; **Acceptance:** 48.5%  
+**Tags:** `Binary Search` `Interactive`
+
+---
 ## [2026-12-31] #1791 — [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/)
 
 **Difficulty:** 🟢 Easy &nbsp;|&nbsp; **Acceptance:** 87.3%  
